@@ -2,7 +2,6 @@
 
 <p align="center">
   <b>Full Stack Developer</b> · React · Next.js · TypeScript · Node.js<br/>
-  📍 Paraná, Brazil · Open to new opportunities
 </p>
 
 <p align="center">
